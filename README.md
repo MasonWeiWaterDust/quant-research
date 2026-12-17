@@ -6,3 +6,4 @@ A collection of projects published by Bloomberg's Quantitative Finance Research 
 [View documentation](covid/README.md)
 
 git test
+git test 2
